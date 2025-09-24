@@ -20,4 +20,4 @@ jobs:
 
         if: github.ref == 'refs/heads/main'
 
-        run: echo "CI pipeline is running via GitHub Actions!
+        run: echo "CI pipeline is running via GitHub Actions!"
